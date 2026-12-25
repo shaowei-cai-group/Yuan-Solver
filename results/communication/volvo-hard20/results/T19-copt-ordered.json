@@ -1,0 +1,31 @@
+{
+  "id": "T19",
+  "engine": "copt",
+  "mode": "ordered",
+  "cpu": 87,
+  "threads": 1,
+  "kbps": 337,
+  "increment": 0,
+  "version": "8.0.7",
+  "python": "3.13.12",
+  "source_sha": "96c99ddb04baf3c9a3a9977a6f43e064b5b69c656c6d1942015331134eb32166",
+  "script_sha": "fdb91b7b789106d6cb7f955369d4f5f0d1abfedc29e87e43ec855e587b734da4",
+  "limit_s": 300.0,
+  "start_utc": "2026-12-25T06:40:36.869137+00:00",
+  "status_code": 8,
+  "has_mip_sol": 0,
+  "solver_s": 299.987389087677,
+  "nodes": 179543,
+  "variables": 1378,
+  "constraints": 1830,
+  "parameters": {
+    "Threads": 1,
+    "TimeLimit": 299.9871892821975
+  },
+  "status": "TIMEOUT",
+  "timeout": true,
+  "wall_s": 300.00377191463485,
+  "cpu_s": 300.00644842500003,
+  "model_s": 0.012810717802494764,
+  "phase": []
+}

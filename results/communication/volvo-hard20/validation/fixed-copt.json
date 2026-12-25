@@ -1,0 +1,682 @@
+[
+  {
+    "id": "T01",
+    "kbps": 216,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T01",
+    "kbps": 216,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T01",
+    "kbps": 216,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T01",
+    "kbps": 216,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T02",
+    "kbps": 256,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T02",
+    "kbps": 256,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T02",
+    "kbps": 256,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T02",
+    "kbps": 256,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T03",
+    "kbps": 230,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T03",
+    "kbps": 230,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T03",
+    "kbps": 230,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T03",
+    "kbps": 230,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T04",
+    "kbps": 272,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T04",
+    "kbps": 272,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T04",
+    "kbps": 272,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T04",
+    "kbps": 272,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T05",
+    "kbps": 243,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T05",
+    "kbps": 243,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T05",
+    "kbps": 243,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T05",
+    "kbps": 243,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T06",
+    "kbps": 288,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T06",
+    "kbps": 288,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T06",
+    "kbps": 288,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T06",
+    "kbps": 288,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T07",
+    "kbps": 257,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T07",
+    "kbps": 257,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T07",
+    "kbps": 257,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T07",
+    "kbps": 257,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T08",
+    "kbps": 304,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T08",
+    "kbps": 304,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T08",
+    "kbps": 304,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T08",
+    "kbps": 304,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T09",
+    "kbps": 270,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T09",
+    "kbps": 270,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T09",
+    "kbps": 270,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T09",
+    "kbps": 270,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T10",
+    "kbps": 320,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T10",
+    "kbps": 320,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T10",
+    "kbps": 320,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T10",
+    "kbps": 320,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T11",
+    "kbps": 284,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T11",
+    "kbps": 284,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T11",
+    "kbps": 284,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T11",
+    "kbps": 284,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T12",
+    "kbps": 336,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T12",
+    "kbps": 336,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T12",
+    "kbps": 336,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T12",
+    "kbps": 336,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T13",
+    "kbps": 297,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T13",
+    "kbps": 297,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T13",
+    "kbps": 297,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T13",
+    "kbps": 297,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T14",
+    "kbps": 352,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T14",
+    "kbps": 352,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T14",
+    "kbps": 352,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T14",
+    "kbps": 352,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T15",
+    "kbps": 311,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T15",
+    "kbps": 311,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T15",
+    "kbps": 311,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T15",
+    "kbps": 311,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T16",
+    "kbps": 368,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T16",
+    "kbps": 368,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T16",
+    "kbps": 368,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T16",
+    "kbps": 368,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T17",
+    "kbps": 324,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T17",
+    "kbps": 324,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T17",
+    "kbps": 324,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T17",
+    "kbps": 324,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T18",
+    "kbps": 384,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T18",
+    "kbps": 384,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T18",
+    "kbps": 384,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T18",
+    "kbps": 384,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T19",
+    "kbps": 338,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T19",
+    "kbps": 338,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T19",
+    "kbps": 338,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T19",
+    "kbps": 338,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T20",
+    "kbps": 400,
+    "mode": "plain",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T20",
+    "kbps": 400,
+    "mode": "ordered",
+    "zeroed_ids": [],
+    "status": "OPTIMAL"
+  },
+  {
+    "id": "T20",
+    "kbps": 400,
+    "mode": "plain",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  },
+  {
+    "id": "T20",
+    "kbps": 400,
+    "mode": "ordered",
+    "zeroed_ids": [
+      1,
+      2
+    ],
+    "status": "INFEASIBLE"
+  }
+]

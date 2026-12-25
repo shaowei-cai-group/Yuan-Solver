@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+
+# Keep the logs covered by the communication package's SHA256SUMS.
+!/results/communication/volvo-hard20/results/*.log
+
+# The large Energy94 distribution is stored separately from the Git tree.
+/results/energy/energy94-dataset-logs-proofs.zip
+/results/energy/energy94-dataset-logs-proofs/
+/results/energy/check-energy

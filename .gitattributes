@@ -1,0 +1,3 @@
+# The original package includes LF and CRLF files with checksums over raw bytes.
+results/communication/volvo-hard20/** -text
+results/energy/summary.csv text eol=lf

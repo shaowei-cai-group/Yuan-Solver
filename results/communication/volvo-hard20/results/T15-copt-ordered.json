@@ -1,0 +1,31 @@
+{
+  "id": "T15",
+  "engine": "copt",
+  "mode": "ordered",
+  "cpu": 71,
+  "threads": 1,
+  "kbps": 310,
+  "increment": 0,
+  "version": "8.0.7",
+  "python": "3.13.12",
+  "source_sha": "ec675f93e879ba22d5f51fae7cf89c80c18ffd22ea30798e925aa557a702060c",
+  "script_sha": "fdb91b7b789106d6cb7f955369d4f5f0d1abfedc29e87e43ec855e587b734da4",
+  "limit_s": 300.0,
+  "start_utc": "2026-12-25T06:40:36.887880+00:00",
+  "status_code": 8,
+  "has_mip_sol": 0,
+  "solver_s": 299.9870779514313,
+  "nodes": 159022,
+  "variables": 1416,
+  "constraints": 1830,
+  "parameters": {
+    "Threads": 1,
+    "TimeLimit": 299.9868470928632
+  },
+  "status": "TIMEOUT",
+  "timeout": true,
+  "wall_s": 300.00710091087967,
+  "cpu_s": 300.00978026999996,
+  "model_s": 0.013152907136827707,
+  "phase": []
+}

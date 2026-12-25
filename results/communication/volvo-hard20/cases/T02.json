@@ -1,0 +1,434 @@
+{
+  "id": "T02",
+  "bits": 29,
+  "kbps": 255,
+  "rows": [
+    {
+      "id": 1,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 2,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 3,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 4,
+      "sender": "ECU_4",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 5,
+      "sender": "ECU_4",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 6,
+      "sender": "ECU_4",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 7,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 8,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 9,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 10,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 11,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 12,
+      "sender": "ECU_6",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 13,
+      "sender": "ECU_7",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 14,
+      "sender": "ECU_6",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 15,
+      "sender": "ECU_7",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 16,
+      "sender": "ECU_2",
+      "payload_bytes": 8,
+      "period_ms": 20,
+      "deadline_us": 18000
+    },
+    {
+      "id": 17,
+      "sender": "ECU_6",
+      "payload_bytes": 8,
+      "period_ms": 20,
+      "deadline_us": 18000
+    },
+    {
+      "id": 18,
+      "sender": "ECU_7",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 19,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 10,
+      "deadline_us": 8500
+    },
+    {
+      "id": 20,
+      "sender": "ECU_7",
+      "payload_bytes": 8,
+      "period_ms": 20,
+      "deadline_us": 18000
+    },
+    {
+      "id": 21,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 22,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 23,
+      "sender": "ECU_7",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 24,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 200,
+      "deadline_us": 150000
+    },
+    {
+      "id": 25,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 26,
+      "sender": "ECU_1",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 27,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 28,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 500,
+      "deadline_us": 375000
+    },
+    {
+      "id": 29,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 30,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 31,
+      "sender": "ECU_6",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 32,
+      "sender": "ECU_7",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 33,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 50,
+      "deadline_us": 45000
+    },
+    {
+      "id": 34,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 500,
+      "deadline_us": 375000
+    },
+    {
+      "id": 35,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 36,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 500,
+      "deadline_us": 375000
+    },
+    {
+      "id": 37,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 38,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 39,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 40,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 41,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 42,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 43,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 44,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 100,
+      "deadline_us": 75000
+    },
+    {
+      "id": 45,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 46,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 47,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 48,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 49,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 50,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 51,
+      "sender": "ECU_8",
+      "payload_bytes": 8,
+      "period_ms": 200,
+      "deadline_us": 150000
+    },
+    {
+      "id": 52,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 53,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 54,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 55,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 56,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 57,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 58,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 59,
+      "sender": "ECU_5",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 60,
+      "sender": "ECU_9",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    },
+    {
+      "id": 61,
+      "sender": "ECU_9",
+      "payload_bytes": 8,
+      "period_ms": 1000,
+      "deadline_us": 750000
+    }
+  ]
+}

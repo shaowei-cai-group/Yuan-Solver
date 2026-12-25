@@ -1,0 +1,149 @@
+Setting log file to T14-copt-ordered.log
+Setting parameter 'Threads' to 1
+Setting parameter 'TimeLimit' to 299.987
+Model fingerprint: abe3f730
+
+Using Cardinal Optimizer v8.0.7 (e9a62f7d0e) on Linux (Ubuntu 22.04.4 LTS - x86_64)
+The CPU model is AMD EPYC 9Y24 96-Core Processor
+Hardware has 192 physical cores and 384 logical cores. Using instruction set X86_NATIVE (1)
+Minimizing a MIP problem
+
+The original problem has:
+    1830 rows, 1402 columns and 5001 non-zero elements
+    1402 integers
+
+Starting the MIP solver with 1 thread and 1 task
+
+Presolving the problem
+
+The presolved problem has:
+    1775 rows, 2743 columns and 6232 non-zero elements
+    9 binaries and 1393 integers
+
+Problem info:
+    Range of matrix coefficients:    [1e+00,2e+05]
+    Range of rhs coefficients:       [2e+02,3e+03]
+    Range of bound coefficients:     [1e+00,3e+05]
+    Range of cost coefficients:      [0e+00,0e+00]
+    Density of cost:                     0.0%
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+         0         1      --       0  0.000000e+00            --     Inf  0.01s
+         0         1      --     349  0.000000e+00            --     Inf  2.66s
+         0         1      --     434  0.000000e+00            --     Inf  2.78s
+         0         1      --     297  0.000000e+00            --     Inf  2.81s
+         0         1      --     270  0.000000e+00            --     Inf  2.82s
+         0         1      --     292  0.000000e+00            --     Inf  2.84s
+         0         1      --     247  0.000000e+00            --     Inf  2.86s
+         0         1      --     277  0.000000e+00            --     Inf  2.87s
+         0         1      --     277  0.000000e+00            --     Inf  2.90s
+         0         1      --     246  0.000000e+00            --     Inf  2.92s
+         0         1      --     249  0.000000e+00            --     Inf  2.94s
+         0         1      --     258  0.000000e+00            --     Inf  2.95s
+         0         1      --     268  0.000000e+00            --     Inf  2.97s
+         0         1      --     249  0.000000e+00            --     Inf  3.00s
+         0         1      --     251  0.000000e+00            --     Inf  3.02s
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+         0         1      --     260  0.000000e+00            --     Inf  3.03s
+         0         1      --     273  0.000000e+00            --     Inf  3.05s
+         0         1      --     264  0.000000e+00            --     Inf  3.07s
+         0         1      --     263  0.000000e+00            --     Inf  3.10s
+         0         1      --     238  0.000000e+00            --     Inf  3.13s
+         0         1      --     231  0.000000e+00            --     Inf  3.15s
+         1         2    2586     231  0.000000e+00            --     Inf  3.22s
+         2         3    1309     199  0.000000e+00            --     Inf  3.22s
+         3         4   877.7     197  0.000000e+00            --     Inf  3.22s
+         4         5   686.5     191  0.000000e+00            --     Inf  3.23s
+         5         6   550.0     187  0.000000e+00            --     Inf  3.23s
+         6         5   458.3     187  0.000000e+00            --     Inf  3.23s
+         7         6   401.4     195  0.000000e+00            --     Inf  3.23s
+         8         7   351.5     190  0.000000e+00            --     Inf  3.23s
+         9         8   313.2     190  0.000000e+00            --     Inf  3.24s
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+        10         9   286.9     171  0.000000e+00            --     Inf  3.24s
+        20        13   150.9     135  0.000000e+00            --     Inf  3.26s
+        30         7   111.2     181  0.000000e+00            --     Inf  3.28s
+        40         5    87.0     200  0.000000e+00            --     Inf  3.29s
+        50        15    83.7     167  0.000000e+00            --     Inf  3.33s
+        60        15    74.9     210  0.000000e+00            --     Inf  3.36s
+        70        13    67.6     161  0.000000e+00            --     Inf  3.37s
+        80         9    60.3     176  0.000000e+00            --     Inf  3.38s
+        90         5    57.0     173  0.000000e+00            --     Inf  3.40s
+       100         1    54.5     217  0.000000e+00            --     Inf  3.43s
+       110        11    60.2     233  0.000000e+00            --     Inf  3.52s
+       120        19    65.4     272  0.000000e+00            --     Inf  3.58s
+       130        29    70.0     234  0.000000e+00            --     Inf  3.63s
+       140        39    67.1     164  0.000000e+00            --     Inf  3.66s
+       150        37    64.1     104  0.000000e+00            --     Inf  3.71s
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+       160        33    62.2     126  0.000000e+00            --     Inf  3.73s
+       170        39    60.8     183  0.000000e+00            --     Inf  3.76s
+       180        49    62.4     176  0.000000e+00            --     Inf  3.80s
+       190        59    62.0     184  0.000000e+00            --     Inf  3.83s
+       200        55    59.6     160  0.000000e+00            --     Inf  3.84s
+       300       147    46.7      78  0.000000e+00            --     Inf  5.03s
+       400       187    38.0      53  0.000000e+00            --     Inf  5.15s
+       500       217    32.6      21  0.000000e+00            --     Inf  5.27s
+       600        19    42.3     163  0.000000e+00            --     Inf  6.38s
+       700        63    44.0      80  0.000000e+00            --     Inf  6.69s
+       800        63    40.8      92  0.000000e+00            --     Inf  6.82s
+       900       133    37.6      23  0.000000e+00            --     Inf  6.98s
+      1000        69    34.0      68  0.000000e+00            --     Inf  7.03s
+      1100        63    32.5      93  0.000000e+00            --     Inf  7.15s
+      1200        81    32.8      34  0.000000e+00            --     Inf  7.34s
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+      1300       161    33.0      45  0.000000e+00            --     Inf  7.54s
+      1400       185    32.5     101  0.000000e+00            --     Inf  7.70s
+      1500       219    32.9      30  0.000000e+00            --     Inf  7.88s
+      1600       215    32.9      45  0.000000e+00            --     Inf  8.05s
+      1700       215    32.5      32  0.000000e+00            --     Inf  8.22s
+      1800       227    32.0      35  0.000000e+00            --     Inf  8.39s
+      1900       237    31.9      20  0.000000e+00            --     Inf  8.55s
+      2000       223    31.8      35  0.000000e+00            --     Inf  8.70s
+      3000       201    28.1      37  0.000000e+00            --     Inf 10.48s
+      4000       135    24.3      54  0.000000e+00            --     Inf 11.86s
+      5000        37    25.1      53  0.000000e+00            --     Inf 14.69s
+      6000        61    24.8      51  0.000000e+00            --     Inf 16.52s
+      7000        29    25.2      51  0.000000e+00            --     Inf 18.82s
+      8000        77    25.1     115  0.000000e+00            --     Inf 20.90s
+      9000        75    23.8      77  0.000000e+00            --     Inf 22.46s
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+     10000       119    24.3     112  0.000000e+00            --     Inf 24.77s
+     11000       107    23.8      68  0.000000e+00            --     Inf 26.75s
+     12000       103    23.5     119  0.000000e+00            --     Inf 28.84s
+     13000       143    23.6      53  0.000000e+00            --     Inf 31.05s
+     14000       105    23.2      98  0.000000e+00            --     Inf 32.79s
+     15000        95    23.2     119  0.000000e+00            --     Inf 34.84s
+     16000        99    23.4      53  0.000000e+00            --     Inf 37.18s
+     17000        47    23.5      99  0.000000e+00            --     Inf 39.12s
+     18000        71    23.3      53  0.000000e+00            --     Inf 40.72s
+     19000        77    23.2      82  0.000000e+00            --     Inf 42.63s
+     20000        85    23.2      56  0.000000e+00            --     Inf 45.03s
+     30000        97    23.5      45  0.000000e+00            --     Inf 63.92s
+     40000        43    24.0     230  0.000000e+00            --     Inf 84.17s
+     50000       229    26.6     204  0.000000e+00            --     Inf   115s
+     60000       751    27.1     175  0.000000e+00            --     Inf   142s
+
+     Nodes    Active  LPit/n  IntInf     BestBound  BestSolution     Gap   Time
+     70000      1937    28.2     297  0.000000e+00            --     Inf   164s
+     80000      2835    28.0     162  0.000000e+00            --     Inf   181s
+     90000      3919    28.1     331  0.000000e+00            --     Inf   200s
+    100000      4673    27.7     225  0.000000e+00            --     Inf   219s
+    110000      4841    26.9     207  0.000000e+00            --     Inf   236s
+    120000      4843    26.2     217  0.000000e+00            --     Inf   253s
+    130000      4833    25.6     275  0.000000e+00            --     Inf   270s
+    140000      4625    24.9     288  0.000000e+00            --     Inf   287s
+    148531      4791    24.5      83  0.000000e+00            --     Inf   299s
+
+Best solution   : +inf
+Best bound      : 0.000000000
+Best gap        : +inf
+Solve time      : 299.99
+Solve node      : 148531
+MIP status      : stopped (time limit reached)
+Solution status : unknown

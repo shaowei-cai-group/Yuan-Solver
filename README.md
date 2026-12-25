@@ -1,6 +1,6 @@
 # Yuan-Solver
 
-English · [简体中文](README.zh-CN.md)
+[Chinese overview](overview.zh-CN.md)
 
 Yuan-Solver is a self-improving meta-solver that can **design algorithms while solving a problem**. A language model agent coordinates solvers for Boolean satisfiability (SAT), pseudo-Boolean satisfiability (PBS), and mixed-integer programming (MIP). After each batch of problems, the system adds reusable methods to a shared library and refines how the agent chooses and tests them.
 
@@ -51,10 +51,17 @@ In the [published MIPLIB 2017 benchmark results][milp], the best-performing comm
 
 ## Industrial applications
 
-- **Real-time communication in construction equipment.** We built 20 scheduling instances from public data released by Volvo Construction Equipment. At 134 kbit/s and on harder infeasible instances near the feasibility threshold, the specialized algorithm decided feasibility in about **2 ms**, roughly 1,000 times faster than the reference solver.
-- **Power system scheduling.** We tested 94 instances covering thermal unit commitment, renewable energy integration, pumped storage scheduling, network reconfiguration under wildfire risk, and interregional hydropower optimization. On several large scheduling instances, the specialized algorithms averaged **100 ms** per solve, several thousand times faster than the commercial solvers we compared against.
+- **[Real-time communication in construction equipment](results/communication/README.md).** We built 20 scheduling instances from public data released by Volvo Construction Equipment. Under the fixed-phase model, all 20 are infeasible at the specified rate and feasible at 1 kbit/s above it.
+- **[Power system scheduling](results/energy/README.md).** The 94 instances cover large-scale thermal unit commitment, coordinated scheduling of pumped-storage hydropower, and cross-regional optimization of hydropower resources. All 94 MIP instances and their LP relaxations passed independent numerical checks.
 
-These timings measure the specialized algorithms on the cases described above. For problems with unfamiliar structure and applications that require an immediate response, performance still depends on the underlying solvers.
+### Industrial Benchmarks and Results
+
+| Benchmark | Instances | Results | Dataset | Verification |
+| --- | ---: | --- | --- | --- |
+| Communication Scheduling | 20 | [Results](./results/communication/volvo-hard20/summary.csv) | [Download ZIP](./results/communication/volvo-hard20.zip) | [Verify](./results/communication/README.md) |
+| Power System Scheduling | 94 | [Results](./results/energy/summary.csv) | [Download ZIP](https://github.com/shaowei-cai-group/Yuan-Solver/releases/download/industrial-v1.0/energy94-dataset-logs-proofs.zip) | [Verify](./results/energy/README.md) |
+
+See the [benchmark index](./results/README.md) for dataset contents and verification requirements.
 
 ## Team
 
