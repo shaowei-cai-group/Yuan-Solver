@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 Yuan-Solver is a self-improving meta-solver that can **design algorithms while solving a problem**. A language model agent coordinates solvers for Boolean satisfiability (SAT), pseudo-Boolean satisfiability (PBS), and mixed-integer programming (MIP). After each batch of problems, the system adds reusable methods to a shared library and refines how the agent chooses and tests them.
 
-In our evaluation, Yuan-Solver **solved all 2,513 distinct instances** across the 2024–2026 SAT Competition Main Track, both decision tracks of the 2024–2026 Pseudo-Boolean Competition, and the MIPLIB 2017 v2 benchmark set.
+In our evaluation, Yuan-Solver **solved all 2,513 distinct instances** across the 2024–2026 SAT Competition Main Track, both decision tracks of the 2024–2026 Pseudo-Boolean Competition, and the MIPLIB 2017 benchmark set.
 
 ## Benchmark results
 
@@ -13,7 +13,7 @@ In our evaluation, Yuan-Solver **solved all 2,513 distinct instances** across th
 | SAT Main Track | 1,166 / 1,166 | 100% | 5,000 s | 1 |
 | PBS linear decision (DEC-LIN) | 1,080 / 1,080 | 100% | 3,600 s | 1 |
 | PBS nonlinear decision (DEC-NLC) | 27 / 27 | 100% | 3,600 s | 1 |
-| [MIPLIB 2017 v2][miplib] | 240 / 240 | 100% | 7,200 s | 12 |
+| [MIPLIB 2017][miplib] | 240 / 240 | 100% | 7,200 s | 12 |
 | **Total** | **2,513 / 2,513** | **100%** | — | — |
 
 We ran Yuan-Solver on AMD EPYC 9Y54 servers. Counting each instance once across years leaves 2,273 competition instances. Of these, **131 SAT instances and 87 PBS instances** went unsolved by every entrant in their track in at least one year. The PBS count includes both sequential and parallel entries.
@@ -39,7 +39,7 @@ Across the three editions, the SAT Main Track winners solved 909 of 1,200 entrie
 
 </details>
 
-In the [published MIPLIB 2017 benchmark results][milp], the best-performing commercial solver [solved 225 of 240 instances][milp-results] (93.75%). In our evaluation, Yuan-Solver solved all 240 instances in the MIPLIB 2017 v2 benchmark set (100%).
+In the [published MIPLIB 2017 benchmark results][milp], the best-performing commercial solver [solved 225 of 240 instances][milp-results] (93.75%). In our evaluation, Yuan-Solver solved all 240 instances in the MIPLIB 2017 benchmark set (100%).
 
 ## How it works
 
